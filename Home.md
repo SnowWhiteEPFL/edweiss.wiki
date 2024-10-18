@@ -8,6 +8,10 @@ This is the sprint sheet for the standups:
 
 https://docs.google.com/spreadsheets/d/1RiW330UvmTNNilUDQ0--_k7B8IkFUztvDKMpLw560-c/edit?gid=1543928371#gid=1543928371
 
+This is the individual sprint sheet for sprint 1:
+
+https://docs.google.com/spreadsheets/d/1GfL9LVufOHxFjW1Z0XEpG3FQy6HI5w6xACMPdSQHS7M/edit?gid=1766346534#gid=1766346534
+
 This is the individual sprint sheet for sprint 2:
 
 https://docs.google.com/spreadsheets/d/1ovZdd7--TGOVpDrLvRNvHR9x3bHP3mK4virGqiCDIV0/edit?gid=1766346534#gid=1766346534
