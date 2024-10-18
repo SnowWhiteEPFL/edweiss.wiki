@@ -15,7 +15,6 @@ https://docs.google.com/spreadsheets/d/1GfL9LVufOHxFjW1Z0XEpG3FQy6HI5w6xACMPdSQH
 This is the individual sprint sheet for sprint 2:
 
 https://docs.google.com/spreadsheets/d/1ovZdd7--TGOVpDrLvRNvHR9x3bHP3mK4virGqiCDIV0/edit?gid=1766346534#gid=1766346534
-
 This is the build APK for our app for the MS1:
 
-https://expo.dev/accounts/snowwhiteepfl/projects/edweiss/builds/ae94fbb4-c77e-45dd-99e4-edb917b660ed
+https://expo.dev/artifacts/eas/ou5inKwvRawzPr6cyd2bfk.apk
