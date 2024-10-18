@@ -18,3 +18,4 @@ https://docs.google.com/spreadsheets/d/1ovZdd7--TGOVpDrLvRNvHR9x3bHP3mK4virGqiCD
 This is the build APK for our app for the MS1:
 
 https://expo.dev/artifacts/eas/ou5inKwvRawzPr6cyd2bfk.apk
+https://expo.dev/accounts/snowwhiteepfl/projects/edweiss/builds/ae94fbb4-c77e-45dd-99e4-edb917b660ed
