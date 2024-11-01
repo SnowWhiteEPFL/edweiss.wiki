@@ -17,6 +17,10 @@ This is the sprint sheet for the standups:
 
 https://docs.google.com/spreadsheets/d/1RiW330UvmTNNilUDQ0--_k7B8IkFUztvDKMpLw560-c/edit?gid=1543928371#gid=1543928371
 
+This is the team scrum document:
+
+https://docs.google.com/spreadsheets/d/1aAmBqrurYZTNAUSQYxgHeLXjhMrvaasnfNxgK5P4CfM/edit?gid=1160705077#gid=1160705077
+
 This is the individual sprint sheet for sprint 1:
 
 https://docs.google.com/spreadsheets/d/1GfL9LVufOHxFjW1Z0XEpG3FQy6HI5w6xACMPdSQHS7M/edit?gid=1766346534#gid=1766346534
