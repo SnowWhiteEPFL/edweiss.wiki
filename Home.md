@@ -4,6 +4,15 @@ This is the architecture diagram of the application:
 
 [Bloc-notes_sans_titre.pdf](https://github.com/user-attachments/files/17414190/Bloc-notes_sans_titre.pdf)
 
+This is the build APK for our app for the MS1:
+
+https://expo.dev/artifacts/eas/ou5inKwvRawzPr6cyd2bfk.apk
+
+If it does not work this is the build execution through expo
+
+https://expo.dev/accounts/snowwhiteepfl/projects/edweiss/builds/ae94fbb4-c77e-45dd-99e4-edb917b660ed
+
+
 This is the sprint sheet for the standups: 
 
 https://docs.google.com/spreadsheets/d/1RiW330UvmTNNilUDQ0--_k7B8IkFUztvDKMpLw560-c/edit?gid=1543928371#gid=1543928371
@@ -16,10 +25,7 @@ This is the individual sprint sheet for sprint 2:
 
 https://docs.google.com/spreadsheets/d/1ovZdd7--TGOVpDrLvRNvHR9x3bHP3mK4virGqiCDIV0/edit?gid=1766346534#gid=1766346534
 
-This is the build APK for our app for the MS1:
+This is the individual sprint sheet for sprint 3:
 
-https://expo.dev/artifacts/eas/ou5inKwvRawzPr6cyd2bfk.apk
+https://docs.google.com/spreadsheets/d/1oLGYxiRR9gWj84xeEDbNMENqE26iOJR8MyeTuRVxrX4/edit?gid=598593237#gid=598593237
 
-If it does not work this is the build execution through expo
-
-https://expo.dev/accounts/snowwhiteepfl/projects/edweiss/builds/ae94fbb4-c77e-45dd-99e4-edb917b660ed
