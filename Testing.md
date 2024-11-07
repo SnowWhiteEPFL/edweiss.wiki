@@ -2,7 +2,7 @@
 
 ## General comments:
 
-You might want to mock Youssef's custom components, such as TView or TTouchableOpacity etc. Here are exerpts of those two components:
+You might want to mock Youssef's custom components, such as TView or TTouchableOpacity etc. Here are excerpts of those two components (the path should start from testing file):
 
 ```typescript
 
