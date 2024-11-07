@@ -41,20 +41,22 @@ jest.mock('@react-native-firebase/auth', () => ({
 	currentUser: { uid: 'firebase-test-uid', email: 'firebase-test@example.com' },
 }));
 
-jest.mock('@react-native-firebase/firestore', () => { // this one does not work yet.
-  const mockCollection = jest.fn(() => ({
-    doc: jest.fn(() => ({
-      set: jest.fn(() => Promise.resolve()),
-      get: jest.fn(() => Promise.resolve({ exists: true, data: () => ({ field: 'value' }) })),
-    })),
-  }));
+jest.mock('@react-native-firebase/firestore', () => {
+	const mockCollection = jest.fn(() => ({
+		doc: jest.fn(() => ({
+			set: jest.fn(() => Promise.resolve()),
+			get: jest.fn(() => Promise.resolve({ exists: true, data: () => ({ field: 'value' }) })),
+		})),
+	}));
 
-  return {
-    firestore: jest.fn(() => ({
-      collection: mockCollection,  // Mock collection method
-    })),
-    collection: mockCollection,  // Also expose it directly for other uses
-  };
+	// Ensure firestore is mocked as both a function and an object with methods
+	return {
+		__esModule: true,
+		default: jest.fn(() => ({
+			collection: mockCollection,
+		})),
+		collection: mockCollection
+	};
 });
 
 // Mock Firebase Functions
