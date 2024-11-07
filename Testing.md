@@ -41,7 +41,7 @@ jest.mock('@react-native-firebase/auth', () => ({
 	currentUser: { uid: 'firebase-test-uid', email: 'firebase-test@example.com' },
 }));
 
-jest.mock('@react-native-firebase/firestore', () => { // this one does not work here.
+jest.mock('@react-native-firebase/firestore', () => { // this one does not work yet.
   const mockCollection = jest.fn(() => ({
     doc: jest.fn(() => ({
       set: jest.fn(() => Promise.resolve()),
