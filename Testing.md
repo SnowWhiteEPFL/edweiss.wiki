@@ -4,6 +4,8 @@
 
 You might want to mock Youssef's custom components, such as TView or TTouchableOpacity etc. Here are excerpts of those two components (the path should start from testing file):
 
+### 🔴 TTouchableOpacity / TView / TText 🔴
+
 ```typescript
 
 jest.mock('../../components/core/containers/TTouchableOpacity.tsx', () => {
@@ -20,9 +22,45 @@ jest.mock('../../components/core/containers/TView.tsx', () => {
 	return (props: ViewProps) => <View {...props} />;
 });
 
+jest.mock('../../../components/core/TText.tsx', () => {
+    const { Text } = require('react-native');
+    return (props: TextProps) => <Text {...props} />;
+});
+
 ```
 
 As you can see, we are mocking the respective React-Native components.
+
+
+Here other important mocks : 
+
+### 🔴 Toast > show() / i18config / useRouter() / expo-router Stack and Screen 🔴
+
+```typescript
+jest.mock('react-native-toast-message', () => ({
+    show: jest.fn(),
+}));
+
+jest.mock('@/config/i18config', () => ({
+    __esModule: true, // This ensures it's treated as a module with a default export
+    default: jest.fn((key: string) => key), // Mock `t` to return the key as the translation
+}));
+
+jest.mock('expo-router', () => ({
+    useRouter: jest.fn(), // Mock useRouter
+}));
+
+// Mock expo-router Stack and Screen
+jest.mock('expo-router', () => ({
+    router: { push: jest.fn() },
+    Stack: {
+        Screen: jest.fn(({ options }) => (
+            <>{options.title}</> // Simulate rendering the title for the test
+        )),
+    },
+}));
+
+```
 
 ## When testing components disconnected from Firebase:
 
@@ -76,6 +114,10 @@ jest.mock('@react-native-firebase/storage', () => ({
 
 jest.mock('@/contexts/auth', () => ({
 	useAuth: jest.fn(),					// mock authentication
+}));
+
+jest.mock('@/config/firebase', () => ({
+    callFunction: jest.fn(),
 }));
 
 jest.mock('react-native/Libraries/Settings/Settings', () => ({
