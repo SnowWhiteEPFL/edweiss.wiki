@@ -33,3 +33,7 @@ This is the individual sprint sheet for sprint 3:
 
 https://docs.google.com/spreadsheets/d/1oLGYxiRR9gWj84xeEDbNMENqE26iOJR8MyeTuRVxrX4/edit?gid=598593237#gid=598593237
 
+
+This is the individual sprint sheet for sprint 4:
+https://docs.google.com/spreadsheets/d/1fTFpTE3np1hfjrVYfQvxOerh_klOxzvtYpHUyer4VB4/edit?gid=598593237#gid=598593237
+
