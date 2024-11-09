@@ -2,7 +2,7 @@
 
 ## General comments:
 
-For eventEmitter problem, to solve it, you need to mock the corresponding thing that you are trying to import.
+### To solve "`new NativeEventEmitter()` requires a non-null argument.", you need to mock the corresponding thing that you are trying to import.
 
 You might want to mock Youssef's custom components, such as TView or TTouchableOpacity etc. Here are excerpts of those two components (the path should start from testing file):
 
