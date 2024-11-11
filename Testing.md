@@ -112,7 +112,7 @@ jest.mock('@react-native-firebase/storage', () => ({
 	})),
 }));
 ```
-Miscellaneous: 
+##Miscellaneous: 
 ```typescript
 
 jest.mock('@/contexts/auth', () => ({
@@ -144,5 +144,13 @@ jest.mock('@react-native-async-storage/async-storage', () => ({
 	removeItem: jest.fn(),
 }));
 
-
 ```
+When using requestAnimationFrame(), add:
+```typescript
+jest.useFakeTimers(); // before the test description
+
+await waitFor(() => {
+        // inside, put the actions that depended on requestAnimationFrame(), i.e expect(someFunction).toHaveBeenCalled()
+});
+```
+
