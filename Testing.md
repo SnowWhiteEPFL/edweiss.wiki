@@ -111,8 +111,9 @@ jest.mock('@react-native-firebase/storage', () => ({
 		getDownloadURL: jest.fn(() => Promise.resolve('https://example.com/file.png')),
 	})),
 }));
-
-// the following isn't strictly related to firebase, but is necessary when testing firebase related components
+```
+Miscellaneous: 
+```typescript
 
 jest.mock('@/contexts/auth', () => ({
 	useAuth: jest.fn(),					// mock authentication
