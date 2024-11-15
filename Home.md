@@ -8,6 +8,10 @@ This is the build APK for our app for the MS1:
 
 https://expo.dev/artifacts/eas/ou5inKwvRawzPr6cyd2bfk.apk
 
+This is the build APK for out app fr the MS2:
+
+https://expo.dev/accounts/snowwhiteepfl/projects/edweiss/builds/6da0de7d-1cb0-49a3-9937-7293557422b0
+
 If it does not work this is the build execution through expo
 
 https://expo.dev/accounts/snowwhiteepfl/projects/edweiss/builds/ae94fbb4-c77e-45dd-99e4-edb917b660ed
