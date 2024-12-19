@@ -46,7 +46,7 @@ Ferdinand Chiu
 
 Gustavo Maia
 
-Youssef Laraki
+[Youssef Laraki](https://docs.google.com/spreadsheets/d/1XYU4ObZ8fDyHAa1mDq8i_VEZCCkZjiwD0OaAcNRk0VU/edit?gid=279235573#gid=279235573)
 
 Tuan Nguyễn
 
