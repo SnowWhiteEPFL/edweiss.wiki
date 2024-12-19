@@ -2,30 +2,26 @@ Welcome to the EdWeiss wiki!
 
 [This is the architecture diagram of the application](https://github.com/user-attachments/files/17414190/Bloc-notes_sans_titre.pdf).
 
-## APK BUILD
-- This is the [build APK](https://expo.dev/artifacts/eas/ou5inKwvRawzPr6cyd2bfk.apk) for our app for the MS1
-- This is the [build APK](https://expo.dev/accounts/snowwhiteepfl/projects/edweiss/builds/6da0de7d-1cb0-49a3-9937-7293557422b0) for out app fr the MS2
-### If it does not work this is the build execution through expo
-DEPRECATED : https://expo.dev/accounts/snowwhiteepfl/projects/edweiss/builds/ae94fbb4-c77e-45dd-99e4-edb917b660ed
+### APK BUILD
+- The [APK build](https://expo.dev/artifacts/eas/ou5inKwvRawzPr6cyd2bfk.apk) for our app for the MS1
+- The [APK build](https://expo.dev/accounts/snowwhiteepfl/projects/edweiss/builds/6da0de7d-1cb0-49a3-9937-7293557422b0) for our app for the MS2
 
-**TBD**
-
-### This is the sprint sheet for the standups: 
+##### This is the sprint sheet for the standups: 
 https://docs.google.com/spreadsheets/d/1RiW330UvmTNNilUDQ0--_k7B8IkFUztvDKMpLw560-c/edit?gid=1543928371#gid=1543928371
 https://docs.google.com/spreadsheets/d/1RiW330UvmTNNilUDQ0--_k7B8IkFUztvDKMpLw560-c/edit?gid=0#gid=0
 
-### This is the team scrum document:
+##### This is the team scrum document:
 https://docs.google.com/spreadsheets/d/1aAmBqrurYZTNAUSQYxgHeLXjhMrvaasnfNxgK5P4CfM/edit?gid=1160705077#gid=1160705077
 
-### PR/Review Links
-[LINK](https://docs.google.com/document/d/1E002j2FY3mFfQRJZwMNEsKmhSkCR3_hA06ZZb5Lw248/edit?tab=t.0)
+##### PR/Review Links
+[Link.](https://docs.google.com/document/d/1E002j2FY3mFfQRJZwMNEsKmhSkCR3_hA06ZZb5Lw248/edit?tab=t.0)
 
-### All Sprints Team Retrospective
-[LINK](https://docs.google.com/spreadsheets/d/1aAmBqrurYZTNAUSQYxgHeLXjhMrvaasnfNxgK5P4CfM/edit?gid=2144370898#gid=2144370898)
+##### All Sprints Team Retrospective
+[Link.](https://docs.google.com/spreadsheets/d/1aAmBqrurYZTNAUSQYxgHeLXjhMrvaasnfNxgK5P4CfM/edit?gid=2144370898#gid=2144370898)
 
 ## Individual Sprint Sheets
 ### MS1&2
-This is the [individual sprint sheets](https://docs.google.com/spreadsheets/d/1GfL9LVufOHxFjW1Z0XEpG3FQy6HI5w6xACMPdSQHS7M/edit?gid=1766346534#gid=1766346534) for sprint 1
+This is the [individual sprint sheet](https://docs.google.com/spreadsheets/d/1GfL9LVufOHxFjW1Z0XEpG3FQy6HI5w6xACMPdSQHS7M/edit?gid=1766346534#gid=1766346534) for sprint 1
 
 This is the [individual sprint sheet](https://docs.google.com/spreadsheets/d/1ovZdd7--TGOVpDrLvRNvHR9x3bHP3mK4virGqiCDIV0/edit?gid=1766346534#gid=1766346534) for sprint 2
 
@@ -33,7 +29,7 @@ This is the [individual sprint sheet](https://docs.google.com/spreadsheets/d/1oL
 
 This is the [individual sprint sheet](https://docs.google.com/spreadsheets/d/1fTFpTE3np1hfjrVYfQvxOerh_klOxzvtYpHUyer4VB4/edit?gid=598593237#gid=598593237) for sprint 4
 
-### This is the [individual sprint sheet](https://docs.google.com/spreadsheets/d/1xCDimyfOMyfAY53yo6NADq91_VwPCmR9Z14ANJGiwOM/edit?gid=598593237#gid=598593237) for sprint 5
+This is the [individual sprint sheet](https://docs.google.com/spreadsheets/d/1xCDimyfOMyfAY53yo6NADq91_VwPCmR9Z14ANJGiwOM/edit?gid=598593237#gid=598593237) for sprint 5
 
 ### MS3
 Adamm Alaoui
