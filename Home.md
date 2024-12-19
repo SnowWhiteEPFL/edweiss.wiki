@@ -3,8 +3,8 @@ Welcome to the EdWeiss wiki!
 [Architecture diagram of our application.](https://github.com/user-attachments/files/17414190/Bloc-notes_sans_titre.pdf)
 
 #### APK BUILD
-- The [APK build](https://expo.dev/artifacts/eas/ou5inKwvRawzPr6cyd2bfk.apk) for our app for the MS1
-- The [APK build](https://expo.dev/accounts/snowwhiteepfl/projects/edweiss/builds/6da0de7d-1cb0-49a3-9937-7293557422b0) for our app for the MS2
+- The [APK build](https://expo.dev/artifacts/eas/ou5inKwvRawzPr6cyd2bfk.apk) for our app for the MS1.
+- The [APK build](https://expo.dev/accounts/snowwhiteepfl/projects/edweiss/builds/6da0de7d-1cb0-49a3-9937-7293557422b0) for our app for the MS2.
 
 ##### Sprint sheet for the standups
 https://docs.google.com/spreadsheets/d/1RiW330UvmTNNilUDQ0--_k7B8IkFUztvDKMpLw560-c/edit?gid=1543928371#gid=1543928371
