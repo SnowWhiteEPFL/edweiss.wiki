@@ -1,8 +1,6 @@
-Welcome to the edweiss wiki!
+Welcome to the EdWeiss wiki!
 
-This is the architecture diagram of the application:
-
-[Bloc-notes_sans_titre.pdf](https://github.com/user-attachments/files/17414190/Bloc-notes_sans_titre.pdf)
+[This is the architecture diagram of the application](https://github.com/user-attachments/files/17414190/Bloc-notes_sans_titre.pdf).
 
 ## APK BUILD
 - This is the [build APK](https://expo.dev/artifacts/eas/ou5inKwvRawzPr6cyd2bfk.apk) for our app for the MS1
