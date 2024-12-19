@@ -44,7 +44,7 @@ Gustavo Maia
 
 Tuan Nguyễn
 
-Gwenaëlle Queloz
+[Gwenaëlle Queloz](https://docs.google.com/spreadsheets/d/1tik8KpSDRAOhh0c8aK2w9oSyiQH9RQNJydhTOxliwXI/edit?gid=1207464673#gid=1207464673)
 
 
 
