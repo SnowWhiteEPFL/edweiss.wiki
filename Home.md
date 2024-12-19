@@ -42,7 +42,7 @@ Gustavo Maia
 
 [Youssef Laraki](https://docs.google.com/spreadsheets/d/1XYU4ObZ8fDyHAa1mDq8i_VEZCCkZjiwD0OaAcNRk0VU/edit?gid=279235573#gid=279235573)
 
-Tuan Nguyễn
+[Tuan Nguyen] (https://docs.google.com/spreadsheets/d/1OGS44DAcVTNxkWkSqLOAlsO3pRpS18kEcE7vdxWjpY8/edit?gid=1879341638#gid=1879341638)
 
 [Gwenaëlle Queloz](https://docs.google.com/spreadsheets/d/1tik8KpSDRAOhh0c8aK2w9oSyiQH9RQNJydhTOxliwXI/edit?gid=1207464673#gid=1207464673)
 
