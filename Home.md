@@ -34,7 +34,7 @@ The [individual sprint sheet](https://docs.google.com/spreadsheets/d/1xCDimyfOMy
 ### MS3
 Adamm Alaoui
 
-Ferdinand Chiu
+[Ferdinand Chiu](https://docs.google.com/spreadsheets/d/19WRQf1qZfHRegxUQMX15F6JqwHGLMAsWIr_uWAnpNOM/edit?gid=215931830#gid=215931830)
 
 [Florian Dinant](https://docs.google.com/spreadsheets/d/150fuaR7mvYGrZ55xI4F962KEpqNbV16nd8VGRgQrLq0/edit?gid=1502273491#gid=1502273491)
 
